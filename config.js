@@ -1,0 +1,2 @@
+window.CATALOGO={whatsapp:'5588994897535',base:'https://convitespremium2022.github.io/Convites-Premium-Catalo-Oficial/',modelos:[
+['Casamento','Infinito','Convite Infinito'],['Casamento','Cinematográfico','Convite Cinematográfico'],['Infantil','Cinematográfico','1 aninho'],['Infantil','Cinematográfico','5 anos'],['15 anos','Envelope','Cinematográfico • Envelope'],['15 anos','Livro','Cinematográfico • Livro'],['15 anos','Portão','Cinematográfico • Portão']].map((m,i)=>({id:i+1,ocasiao:m[0],experiencia:m[1],nome:m[2],capa:`assets/modelo-0${i+1}.png`,demo:'',preco:''}))};

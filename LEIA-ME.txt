@@ -1,0 +1,5 @@
+CONVITES PREMIUM — CATÁLOGO OFICIAL
+Extraia o ZIP e envie os arquivos e a pasta assets para a raiz do repositório Convites-Premium-Catalo-Oficial. Ative Settings > Pages > Deploy from a branch > main / root.
+Edite config.js: cada modelo possui nome, ocasiao, experiencia, capa, demo (URL completa), preco (texto, ex. R$ 89,90). Para adicionar modelos, acrescente objetos ao array CATALOGO.modelos após a declaração. Os filtros são automáticos. Sem demo o botão fica desativado; sem preço não aparece valor. As capas e banners têm fallback visual até receber as artes.
+Artes PNG na pasta assets: logo.png 1200x400 transparente; banner-desktop.png 1920x650 (espaço livre à esquerda); banner-mobile.png 1080x1350 (espaço livre no topo); modelo-01.png até modelo-07.png 1080x1920; favicon.png 512x512; preview.png 1200x630. Não inserir textos nos banners. A ordem dos modelos está no config.js.
+WhatsApp: 5588994897535. Formulário abre WhatsApp com mensagem preenchida; não armazena dados nem envia automaticamente.
